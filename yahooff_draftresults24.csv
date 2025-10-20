@@ -1,0 +1,161 @@
+pick,round,manager,player,pos,season
+1,1,Caleb,Christian McCaffrey,RB,2024
+2,1,Randy,CeeDee Lamb,WR,2024
+3,1,Matthew,Tyreek Hill,WR,2024
+4,1,Hazy-G,Amon-Ra St. Brown,WR,2024
+5,1,Eric,Breece Hall,RB,2024
+6,1,RJ,Bijan Robinson,RB,2024
+7,1,Esteban,Josh Allen,QB,2024
+8,1,Jacob,Ja'Marr Chase,WR,2024
+9,1,amatya23,Justin Jefferson,WR,2024
+10,1,jeremiah,A.J. Brown,WR,2024
+11,2,jeremiah,Jonathan Taylor,RB,2024
+12,2,amatya23,Marvin Harrison Jr.,WR,2024
+13,2,Jacob,Garrett Wilson,WR,2024
+14,2,Esteban,Mike Evans,WR,2024
+15,2,RJ,Puka Nacua,WR,2024
+16,2,Eric,Jahmyr Gibbs,RB,2024
+17,2,Hazy-G,Kyren Williams,RB,2024
+18,2,Matthew,Davante Adams,WR,2024
+19,2,Randy,Derrick Henry,RB,2024
+20,2,Caleb,Cooper Kupp,WR,2024
+21,3,Caleb,Patrick Mahomes,QB,2024
+22,3,Randy,Saquon Barkley,RB,2024
+23,3,Matthew,Travis Etienne Jr.,RB,2024
+24,3,Hazy-G,Deebo Samuel,WR,2024
+25,3,Eric,Drake London,WR,2024
+26,3,RJ,Isiah Pacheco,RB,2024
+27,3,Esteban,Sam LaPorta,TE,2024
+28,3,Jacob,De'Von Achane,RB,2024
+29,3,amatya23,Travis Kelce,TE,2024
+30,3,jeremiah,Josh Jacobs,RB,2024
+31,4,jeremiah,DK Metcalf,WR,2024
+32,4,amatya23,Alvin Kamara,RB,2024
+33,4,Jacob,Chris Olave,WR,2024
+34,4,Esteban,Michael Pittman Jr.,WR,2024
+35,4,RJ,Brandon Aiyuk,WR,2024
+36,4,Eric,DeVonta Smith,WR,2024
+37,4,Hazy-G,Stefon Diggs,WR,2024
+38,4,Matthew,Nico Collins,WR,2024
+39,4,Randy,DJ Moore,WR,2024
+40,4,Caleb,Jaylen Waddle,WR,2024
+41,5,Caleb,Trey McBride,TE,2024
+42,5,Randy,Jalen Hurts,QB,2024
+43,5,Matthew,Lamar Jackson,QB,2024
+44,5,Hazy-G,C.J. Stroud,QB,2024
+45,5,Eric,Tee Higgins,WR,2024
+46,5,RJ,Amari Cooper,WR,2024
+47,5,Esteban,Kenneth Walker III,RB,2024
+48,5,Jacob,Anthony Richardson Sr.,QB,2024
+49,5,amatya23,Malik Nabers,WR,2024
+50,5,jeremiah,David Montgomery,RB,2024
+51,6,jeremiah,Dalton Kincaid,TE,2024
+52,6,amatya23,Joe Burrow,QB,2024
+53,6,Jacob,Joe Mixon,RB,2024
+54,6,Esteban,Tank Dell,WR,2024
+55,6,RJ,George Pickens,WR,2024
+56,6,Eric,Terry McLaurin,WR,2024
+57,6,Hazy-G,James Cook III,RB,2024
+58,6,Matthew,Aaron Jones Sr.,RB,2024
+59,6,Randy,Zay Flowers,WR,2024
+60,6,Caleb,James Conner,RB,2024
+61,7,Caleb,Christian Kirk,WR,2024
+62,7,Randy,Rachaad White,RB,2024
+63,7,Matthew,George Kittle,TE,2024
+64,7,Hazy-G,Mark Andrews,TE,2024
+65,7,Eric,Kyler Murray,QB,2024
+66,7,RJ,Rhamondre Stevenson,RB,2024
+67,7,Esteban,Keenan Allen,WR,2024
+68,7,Jacob,Najee Harris,RB,2024
+69,7,amatya23,Javonte Williams,RB,2024
+70,7,jeremiah,Jordan Love,QB,2024
+71,8,jeremiah,Chris Godwin Jr.,WR,2024
+72,8,amatya23,Jonathon Brooks,RB,2024
+73,8,Jacob,Kyle Pitts Sr.,TE,2024
+74,8,Esteban,Tony Pollard,RB,2024
+75,8,RJ,Dak Prescott,QB,2024
+76,8,Eric,Calvin Ridley,WR,2024
+77,8,Hazy-G,Rashee Rice,WR,2024
+78,8,Matthew,Raheem Mostert,RB,2024
+79,8,Randy,Nick Chubb,RB,2024
+80,8,Caleb,San Francisco,DEF,2024
+81,9,Caleb,Brock Purdy,QB,2024
+82,9,Randy,Ladd McConkey,WR,2024
+83,9,Matthew,Justin Tucker,K,2024
+84,9,Hazy-G,Zack Moss,RB,2024
+85,9,Eric,Evan Engram,TE,2024
+86,9,RJ,Jake Ferguson,TE,2024
+87,9,Esteban,Baltimore,DEF,2024
+88,9,Jacob,Jayden Reed,WR,2024
+89,9,amatya23,Xavier Worthy,WR,2024
+90,9,jeremiah,D'Andre Swift,RB,2024
+91,10,jeremiah,Christian Watson,WR,2024
+92,10,amatya23,Caleb Williams,QB,2024
+93,10,Jacob,Rome Odunze,WR,2024
+94,10,Esteban,Brandon Aubrey,K,2024
+95,10,RJ,Diontae Johnson,WR,2024
+96,10,Eric,Jaylen Warren,RB,2024
+97,10,Hazy-G,New York,DEF,2024
+98,10,Matthew,Zamir White,RB,2024
+99,10,Randy,Curtis Samuel,WR,2024
+100,10,Caleb,Brian Robinson Jr.,RB,2024
+101,11,Caleb,Gus Edwards,RB,2024
+102,11,Randy,David Njoku,TE,2024
+103,11,Matthew,Dallas,DEF,2024
+104,11,Hazy-G,Devin Singletary,RB,2024
+105,11,Eric,Jaxon Smith-Njigba,WR,2024
+106,11,RJ,Jordan Addison,WR,2024
+107,11,Esteban,Courtland Sutton,WR,2024
+108,11,Jacob,Cleveland,DEF,2024
+109,11,amatya23,Trey Benson,RB,2024
+110,11,jeremiah,Jerome Ford,RB,2024
+111,12,jeremiah,Joshua Palmer,WR,2024
+112,12,amatya23,Brock Bowers,TE,2024
+113,12,Jacob,Tyjae Spears,RB,2024
+114,12,Esteban,Austin Ekeler,RB,2024
+115,12,RJ,Hollywood Brown,WR,2024
+116,12,Eric,Mike Williams,WR,2024
+117,12,Hazy-G,Khalil Shakir,WR,2024
+118,12,Matthew,Chase Brown,RB,2024
+119,12,Randy,DeAndre Hopkins,WR,2024
+120,12,Caleb,Dalton Schultz,TE,2024
+121,13,Caleb,Rashid Shaheed,WR,2024
+122,13,Randy,Ezekiel Elliott,RB,2024
+123,13,Matthew,Brian Thomas Jr.,WR,2024
+124,13,Hazy-G,T.J. Hockenson,TE,2024
+125,13,Eric,Chuba Hubbard,RB,2024
+126,13,RJ,Tyler Lockett,WR,2024
+127,13,Esteban,Romeo Doubs,WR,2024
+128,13,Jacob,Jameson Williams,WR,2024
+129,13,amatya23,Houston,DEF,2024
+130,13,jeremiah,Jayden Daniels,QB,2024
+131,14,jeremiah,Dallas Goedert,TE,2024
+132,14,amatya23,Younghoe Koo,K,2024
+133,14,Jacob,Jared Goff,QB,2024
+134,14,Esteban,Keon Coleman,WR,2024
+135,14,RJ,Harrison Butker,K,2024
+136,14,Eric,Jahan Dotson,WR,2024
+137,14,Hazy-G,Jakobi Meyers,WR,2024
+138,14,Matthew,Jerry Jeudy,WR,2024
+139,14,Randy,Jake Moody,K,2024
+140,14,Caleb,Adonai Mitchell,WR,2024
+141,15,Caleb,Jake Elliott,K,2024
+142,15,Randy,Kansas City,DEF,2024
+143,15,Matthew,Dawson Knox,TE,2024
+144,15,Hazy-G,Rico Dowdle,RB,2024
+145,15,Eric,Pittsburgh,DEF,2024
+146,15,RJ,Buffalo,DEF,2024
+147,15,Esteban,Tua Tagovailoa,QB,2024
+148,15,Jacob,Jason Sanders,K,2024
+149,15,amatya23,Ja'Lynn Polk,WR,2024
+150,15,jeremiah,Ka'imi Fairbairn,K,2024
+151,16,jeremiah,Miami,DEF,2024
+152,16,amatya23,Braelon Allen,RB,2024
+153,16,Jacob,Ricky Pearsall,WR,2024
+154,16,Esteban,Gabe Davis,WR,2024
+155,16,RJ,Detroit,DEF,2024
+156,16,Eric,Evan McPherson,K,2024
+157,16,Hazy-G,Dustin Hopkins,K,2024
+158,16,Matthew,Wan'Dale Robinson,WR,2024
+159,16,Randy,Cole Kmet,TE,2024
+160,16,Caleb,J.K. Dobbins,RB,2024

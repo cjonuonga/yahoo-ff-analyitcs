@@ -1,0 +1,161 @@
+pick,round,manager,player,pos,season
+1,1,Esteban,Ja'Marr Chase,WR,2025
+2,1,noah,Bijan Robinson,RB,2025
+3,1,RJ,Saquon Barkley,RB,2025
+4,1,Hazy-G,Christian McCaffrey,RB,2025
+5,1,Caleb,Jahmyr Gibbs,RB,2025
+6,1,Matthew,Justin Jefferson,WR,2025
+7,1,jeremiah,CeeDee Lamb,WR,2025
+8,1,Randy,Puka Nacua,WR,2025
+9,1,Jacob,Amon-Ra St. Brown,WR,2025
+10,1,Eric,Nico Collins,WR,2025
+11,2,Eric,Derrick Henry,RB,2025
+12,2,Jacob,Josh Jacobs,RB,2025
+13,2,Randy,Malik Nabers,WR,2025
+14,2,jeremiah,Chase Brown,RB,2025
+15,2,Matthew,Ashton Jeanty,RB,2025
+16,2,Caleb,Brian Thomas Jr.,WR,2025
+17,2,Hazy-G,Jonathan Taylor,RB,2025
+18,2,RJ,Drake London,WR,2025
+19,2,noah,Bucky Irving,RB,2025
+20,2,Esteban,A.J. Brown,WR,2025
+21,3,Esteban,Brock Bowers,TE,2025
+22,3,noah,Ladd McConkey,WR,2025
+23,3,RJ,De'Von Achane,RB,2025
+24,3,Hazy-G,Trey McBride,TE,2025
+25,3,Caleb,George Kittle,TE,2025
+26,3,Matthew,Kyren Williams,RB,2025
+27,3,jeremiah,Omarion Hampton,RB,2025
+28,3,Randy,James Cook III,RB,2025
+29,3,Jacob,Josh Allen,QB,2025
+30,3,Eric,Lamar Jackson,QB,2025
+31,4,Eric,Chuba Hubbard,RB,2025
+32,4,Jacob,Marvin Harrison Jr.,WR,2025
+33,4,Randy,Tyreek Hill,WR,2025
+34,4,jeremiah,Jayden Daniels,QB,2025
+35,4,Matthew,Jaxon Smith-Njigba,WR,2025
+36,4,Caleb,Tee Higgins,WR,2025
+37,4,Hazy-G,Davante Adams,WR,2025
+38,4,RJ,Mike Evans,WR,2025
+39,4,noah,Terry McLaurin,WR,2025
+40,4,Esteban,Alvin Kamara,RB,2025
+41,5,Esteban,Jalen Hurts,QB,2025
+42,5,noah,George Pickens,WR,2025
+43,5,RJ,DK Metcalf,WR,2025
+44,5,Hazy-G,Joe Burrow,QB,2025
+45,5,Caleb,Garrett Wilson,WR,2025
+46,5,Matthew,DeVonta Smith,WR,2025
+47,5,jeremiah,Kenneth Walker III,RB,2025
+48,5,Randy,James Conner,RB,2025
+49,5,Jacob,Breece Hall,RB,2025
+50,5,Eric,Xavier Worthy,WR,2025
+51,6,Eric,Tetairoa McMillan,WR,2025
+52,6,Jacob,Jaylen Waddle,WR,2025
+53,6,Randy,TreVeyon Henderson,RB,2025
+54,6,jeremiah,Courtland Sutton,WR,2025
+55,6,Matthew,Patrick Mahomes,QB,2025
+56,6,Caleb,Zay Flowers,WR,2025
+57,6,Hazy-G,DJ Moore,WR,2025
+58,6,RJ,RJ Harvey,RB,2025
+59,6,noah,Sam LaPorta,TE,2025
+60,6,Esteban,Jameson Williams,WR,2025
+61,7,Esteban,Isiah Pacheco,RB,2025
+62,7,noah,Bo Nix,QB,2025
+63,7,RJ,Ricky Pearsall,WR,2025
+64,7,Hazy-G,Stefon Diggs,WR,2025
+65,7,Caleb,Tony Pollard,RB,2025
+66,7,Matthew,D'Andre Swift,RB,2025
+67,7,jeremiah,Calvin Ridley,WR,2025
+68,7,Randy,T.J. Hockenson,TE,2025
+69,7,Jacob,Travis Hunter,WR,2025
+70,7,Eric,Rome Odunze,WR,2025
+71,8,Eric,David Montgomery,RB,2025
+72,8,Jacob,Mark Andrews,TE,2025
+73,8,Randy,Rashee Rice,WR,2025
+74,8,jeremiah,Emeka Egbuka,WR,2025
+75,8,Matthew,Aaron Jones Sr.,RB,2025
+76,8,Caleb,Brock Purdy,QB,2025
+77,8,Hazy-G,Tyrone Tracy Jr.,RB,2025
+78,8,RJ,Travis Kelce,TE,2025
+79,8,noah,Jerry Jeudy,WR,2025
+80,8,Esteban,Chris Olave,WR,2025
+81,9,Esteban,Jakobi Meyers,WR,2025
+82,9,noah,J.K. Dobbins,RB,2025
+83,9,RJ,Baker Mayfield,QB,2025
+84,9,Hazy-G,Jordan Addison,WR,2025
+85,9,Caleb,Kaleb Johnson,RB,2025
+86,9,Matthew,David Njoku,TE,2025
+87,9,jeremiah,Tyler Warren,TE,2025
+88,9,Randy,Dak Prescott,QB,2025
+89,9,Jacob,Jordan Mason,RB,2025
+90,9,Eric,Jauan Jennings,WR,2025
+91,10,Eric,Rashid Shaheed,WR,2025
+92,10,Jacob,Jaylen Warren,RB,2025
+93,10,Randy,Cooper Kupp,WR,2025
+94,10,jeremiah,Tucker Kraft,TE,2025
+95,10,Matthew,Matthew Golden,WR,2025
+96,10,Caleb,Braelon Allen,RB,2025
+97,10,Hazy-G,Deebo Samuel,WR,2025
+98,10,RJ,Philadelphia,DEF,2025
+99,10,noah,Evan Engram,TE,2025
+100,10,Esteban,Travis Etienne Jr.,RB,2025
+101,11,Esteban,Kyler Murray,QB,2025
+102,11,noah,Khalil Shakir,WR,2025
+103,11,RJ,Cam Skattebo,RB,2025
+104,11,Hazy-G,Tank Bigsby,RB,2025
+105,11,Caleb,Drake Maye,QB,2025
+106,11,Matthew,Denver,DEF,2025
+107,11,jeremiah,Zach Charbonnet,RB,2025
+108,11,Randy,Keon Coleman,WR,2025
+109,11,Jacob,Justin Fields,QB,2025
+110,11,Eric,Rhamondre Stevenson,RB,2025
+111,12,Eric,Colston Loveland,TE,2025
+112,12,Jacob,Jayden Reed,WR,2025
+113,12,Randy,Jacory Croskey-Merritt,RB,2025
+114,12,jeremiah,Chris Godwin Jr.,WR,2025
+115,12,Matthew,Michael Pittman Jr.,WR,2025
+116,12,Caleb,Josh Downs,WR,2025
+117,12,Hazy-G,Brian Robinson Jr.,RB,2025
+118,12,RJ,Brandon Aiyuk,WR,2025
+119,12,noah,Javonte Williams,RB,2025
+120,12,Esteban,Darnell Mooney,WR,2025
+121,13,Esteban,Baltimore,DEF,2025
+122,13,noah,Wan'Dale Robinson,WR,2025
+123,13,RJ,Brandon Aubrey,K,2025
+124,13,Hazy-G,Caleb Williams,QB,2025
+125,13,Caleb,Jake Ferguson,TE,2025
+126,13,Matthew,Quinshon Judkins,RB,2025
+127,13,jeremiah,Jared Goff,QB,2025
+128,13,Randy,Nick Chubb,RB,2025
+129,13,Jacob,Dallas Goedert,TE,2025
+130,13,Eric,Jayden Higgins,WR,2025
+131,14,Eric,Hollywood Brown,WR,2025
+132,14,Jacob,Justin Herbert,QB,2025
+133,14,Randy,C.J. Stroud,QB,2025
+134,14,jeremiah,Christian Kirk,WR,2025
+135,14,Matthew,Joe Mixon,RB,2025
+136,14,Caleb,Bhayshul Tuten,RB,2025
+137,14,Hazy-G,Keenan Allen,WR,2025
+138,14,RJ,Dalton Kincaid,TE,2025
+139,14,noah,Xavier Legette,WR,2025
+140,14,Esteban,Zach Ertz,TE,2025
+141,15,Esteban,Tyler Bass,K,2025
+142,15,noah,Najee Harris,RB,2025
+143,15,RJ,San Francisco,DEF,2025
+144,15,Hazy-G,Pittsburgh,DEF,2025
+145,15,Caleb,Minnesota,DEF,2025
+146,15,Matthew,Marvin Mims Jr.,WR,2025
+147,15,jeremiah,Cameron Dicker,K,2025
+148,15,Randy,Kyle Pitts Sr.,TE,2025
+149,15,Jacob,Jake Bates,K,2025
+150,15,Eric,Harrison Butker,K,2025
+151,16,Eric,Buffalo,DEF,2025
+152,16,Jacob,Kansas City,DEF,2025
+153,16,Randy,Chris Boswell,K,2025
+154,16,jeremiah,Green Bay,DEF,2025
+155,16,Matthew,Evan McPherson,K,2025
+156,16,Caleb,Ka'imi Fairbairn,K,2025
+157,16,Hazy-G,Hunter Henry,TE,2025
+158,16,RJ,DeAndre Hopkins,WR,2025
+159,16,noah,New York,DEF,2025
+160,16,Esteban,J.J. McCarthy,QB,2025

@@ -1,0 +1,121 @@
+pick,round,manager,player,pos,season
+1,1,jeremiah,Justin Jefferson,WR,2023
+2,1,Hazy-G,Ja'Marr Chase,WR,2023
+3,1,RJ,Christian McCaffrey,RB,2023
+4,1,Caleb,Austin Ekeler,RB,2023
+5,1,Esteban,Tyreek Hill,WR,2023
+6,1,Matthew,Stefon Diggs,WR,2023
+7,1,--hidden--,Nick Chubb,RB,2023
+8,1,Jacob,Travis Kelce,TE,2023
+9,2,Jacob,Garrett Wilson,WR,2023
+10,2,--hidden--,Bijan Robinson,RB,2023
+11,2,Matthew,Saquon Barkley,RB,2023
+12,2,Esteban,Derrick Henry,RB,2023
+13,2,Caleb,A.J. Brown,WR,2023
+14,2,RJ,Tony Pollard,RB,2023
+15,2,Hazy-G,Josh Jacobs,RB,2023
+16,2,jeremiah,CeeDee Lamb,WR,2023
+17,3,jeremiah,Jalen Hurts,QB,2023
+18,3,Hazy-G,Patrick Mahomes,QB,2023
+19,3,RJ,Davante Adams,WR,2023
+20,3,Caleb,Josh Allen,QB,2023
+21,3,Esteban,Amon-Ra St. Brown,WR,2023
+22,3,Matthew,Jaylen Waddle,WR,2023
+23,3,--hidden--,DeVonta Smith,WR,2023
+24,3,Jacob,Chris Olave,WR,2023
+25,4,Jacob,Joe Mixon,RB,2023
+26,4,--hidden--,Travis Etienne Jr.,RB,2023
+27,4,Matthew,Najee Harris,RB,2023
+28,4,Esteban,Mark Andrews,TE,2023
+29,4,Caleb,Tee Higgins,WR,2023
+30,4,RJ,Cooper Kupp,WR,2023
+31,4,Hazy-G,Aaron Jones Sr.,RB,2023
+32,4,jeremiah,Calvin Ridley,WR,2023
+33,5,jeremiah,Jahmyr Gibbs,RB,2023
+34,5,Hazy-G,DK Metcalf,WR,2023
+35,5,RJ,Amari Cooper,WR,2023
+36,5,Caleb,George Kittle,TE,2023
+37,5,Esteban,Joe Burrow,QB,2023
+38,5,Matthew,Lamar Jackson,QB,2023
+39,5,--hidden--,Deebo Samuel,WR,2023
+40,5,Jacob,Rhamondre Stevenson,RB,2023
+41,6,Jacob,Brandon Aiyuk,WR,2023
+42,6,--hidden--,T.J. Hockenson,TE,2023
+43,6,Matthew,Breece Hall,RB,2023
+44,6,Esteban,Dameon Pierce,RB,2023
+45,6,Caleb,J.K. Dobbins,RB,2023
+46,6,RJ,Darren Waller,TE,2023
+47,6,Hazy-G,Kenneth Walker III,RB,2023
+48,6,jeremiah,Miles Sanders,RB,2023
+49,7,jeremiah,Kyle Pitts Sr.,TE,2023
+50,7,Hazy-G,Dallas Goedert,TE,2023
+51,7,RJ,Keenan Allen,WR,2023
+52,7,Caleb,Tyler Lockett,WR,2023
+53,7,Esteban,Drake London,WR,2023
+54,7,Matthew,DJ Moore,WR,2023
+55,7,--hidden--,Justin Fields,QB,2023
+56,7,Jacob,Justin Herbert,QB,2023
+57,8,Jacob,San Francisco,DEF,2023
+58,8,--hidden--,Dallas,DEF,2023
+59,8,Matthew,Diontae Johnson,WR,2023
+60,8,Esteban,Christian Watson,WR,2023
+61,8,Caleb,Philadelphia,DEF,2023
+62,8,RJ,Trevor Lawrence,QB,2023
+63,8,Hazy-G,Terry McLaurin,WR,2023
+64,8,jeremiah,Jonathan Taylor,RB,2023
+65,9,jeremiah,DeAndre Hopkins,WR,2023
+66,9,Hazy-G,Buffalo,DEF,2023
+67,9,RJ,James Conner,RB,2023
+68,9,Caleb,Tyler Higbee,TE,2023
+69,9,Esteban,Michael Pittman Jr.,WR,2023
+70,9,Matthew,Alexander Mattison,RB,2023
+71,9,--hidden--,Justin Tucker,K,2023
+72,9,Jacob,James Cook III,RB,2023
+73,10,Jacob,Daniel Carlson,K,2023
+74,10,--hidden--,Cam Akers,RB,2023
+75,10,Matthew,Evan Engram,TE,2023
+76,10,Esteban,New York,DEF,2023
+77,10,Caleb,Dalvin Cook,RB,2023
+78,10,RJ,Evan McPherson,K,2023
+79,10,Hazy-G,David Njoku,TE,2023
+80,10,jeremiah,Javonte Williams,RB,2023
+81,11,jeremiah,Dak Prescott,QB,2023
+82,11,Hazy-G,Mike Williams,WR,2023
+83,11,RJ,Alvin Kamara,RB,2023
+84,11,Caleb,Chris Godwin Jr.,WR,2023
+85,11,Esteban,Isiah Pacheco,RB,2023
+86,11,Matthew,Jerry Jeudy,WR,2023
+87,11,--hidden--,David Montgomery,RB,2023
+88,11,Jacob,Khalil Herbert,RB,2023
+89,12,Jacob,Jordan Addison,WR,2023
+90,12,--hidden--,Jahan Dotson,WR,2023
+91,12,Matthew,Harrison Butker,K,2023
+92,12,Esteban,Tyler Bass,K,2023
+93,12,Caleb,Younghoe Koo,K,2023
+94,12,RJ,Baltimore,DEF,2023
+95,12,Hazy-G,Jason Myers,K,2023
+96,12,jeremiah,D'Andre Swift,RB,2023
+97,13,jeremiah,Pat Freiermuth,TE,2023
+98,13,Hazy-G,Deshaun Watson,QB,2023
+99,13,RJ,Aaron Rodgers,QB,2023
+100,13,Caleb,Brock Purdy,QB,2023
+101,13,Esteban,Mike Evans,WR,2023
+102,13,Matthew,Rachaad White,RB,2023
+103,13,--hidden--,Daniel Jones,QB,2023
+104,13,Jacob,Gabe Davis,WR,2023
+105,14,Jacob,George Pickens,WR,2023
+106,14,--hidden--,Dalton Kincaid,TE,2023
+107,14,Matthew,New Orleans,DEF,2023
+108,14,Esteban,A.J. Dillon,RB,2023
+109,14,Caleb,Antonio Gibson,RB,2023
+110,14,RJ,Pittsburgh,DEF,2023
+111,14,Hazy-G,Raheem Mostert,RB,2023
+112,14,jeremiah,Cameron Dicker,K,2023
+113,15,jeremiah,Miami,DEF,2023
+114,15,Hazy-G,Geno Smith,QB,2023
+115,15,RJ,Michael Thomas,WR,2023
+116,15,Caleb,Denver,DEF,2023
+117,15,Esteban,Cole Kmet,TE,2023
+118,15,Matthew,Zay Flowers,WR,2023
+119,15,--hidden--,New England,DEF,2023
+120,15,Jacob,Anthony Richardson Sr.,QB,2023

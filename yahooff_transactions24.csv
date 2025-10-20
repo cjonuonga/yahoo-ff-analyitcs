@@ -1,0 +1,429 @@
+type,player_type,player,from,to,ts,week_idx,bid,season,id
+add,add,Blake Corum,waivers,McConkey See McConkey Do,"08/19/2024, 00:09:34",34,,2024,1
+add,add,Justin Herbert,freeagents,SJ 69er,"08/19/2024, 09:49:30",34,,2024,2
+add/drop,add,Seattle,freeagents,The Aubrey Show,"08/20/2024, 07:19:26",34,,2024,3
+add/drop,drop,Tua Tagovailoa,The Aubrey Show,waivers,"08/20/2024, 07:19:26",34,,2024,4
+add/drop,add,Isaiah Likely,freeagents,SJ 69er,"08/25/2024, 15:56:23",34,,2024,5
+add/drop,drop,Rico Dowdle,SJ 69er,waivers,"08/25/2024, 15:56:23",34,,2024,6
+add,add,Keaton Mitchell,freeagents,SJ 69er,"08/25/2024, 15:57:21",34,,2024,7
+add/drop,add,Jordan Mason,freeagents,SJ 69er,"08/27/2024, 13:57:51",35,,2024,8
+add/drop,drop,Justin Herbert,SJ 69er,waivers,"08/27/2024, 13:57:51",35,,2024,9
+add/drop,add,Dalvin Cook,freeagents,The Aubrey Show,"08/28/2024, 07:43:21",35,,2024,10
+add/drop,drop,Gabe Davis,The Aubrey Show,waivers,"08/28/2024, 07:43:21",35,,2024,11
+add/drop,add,Bucky Irving,freeagents,Child Please,"09/02/2024, 17:07:55",36,,2024,12
+add/drop,drop,Braelon Allen,Child Please,waivers,"09/02/2024, 17:07:55",36,,2024,13
+add/drop,add,Matthew Stafford,freeagents,SJ 69er,"09/08/2024, 15:09:42",36,,2024,14
+add/drop,drop,Jakobi Meyers,SJ 69er,waivers,"09/08/2024, 15:09:42",36,,2024,15
+add/drop,add,Alexander Mattison,waivers,Eric's Excellent Team,"09/11/2024, 00:18:48",37,,2024,16
+add/drop,drop,Mike Williams,Eric's Excellent Team,waivers,"09/11/2024, 00:18:48",37,,2024,17
+add/drop,add,Los Angeles,waivers,Bootyhole Brown,"09/11/2024, 00:18:48",37,,2024,18
+add/drop,drop,Miami,Bootyhole Brown,waivers,"09/11/2024, 00:18:48",37,,2024,19
+add/drop,add,Pat Freiermuth,waivers,McConkey See McConkey Do,"09/11/2024, 00:18:48",37,,2024,20
+add/drop,drop,Cole Kmet,McConkey See McConkey Do,waivers,"09/11/2024, 00:18:48",37,,2024,21
+add/drop,add,Alec Pierce,waivers,The Tightest Ends,"09/11/2024, 00:18:48",37,,2024,22
+add/drop,drop,Jerry Jeudy,The Tightest Ends,waivers,"09/11/2024, 00:18:48",37,,2024,23
+add/drop,add,Allen Lazard,waivers,Eric's Excellent Team,"09/11/2024, 00:18:48",37,,2024,24
+add/drop,drop,Jahan Dotson,Eric's Excellent Team,waivers,"09/11/2024, 00:18:48",37,,2024,25
+add/drop,add,Derek Carr,waivers,The Aubrey Show,"09/11/2024, 00:18:48",37,,2024,26
+add/drop,drop,Dalvin Cook,The Aubrey Show,waivers,"09/11/2024, 00:18:48",37,,2024,27
+add/drop,add,Baker Mayfield,waivers,Bootyhole Brown,"09/11/2024, 00:18:48",37,,2024,28
+add/drop,drop,Joshua Palmer,Bootyhole Brown,waivers,"09/11/2024, 00:18:48",37,,2024,29
+add/drop,add,Chris Boswell,freeagents,SJ 69er,"09/11/2024, 08:04:17",37,,2024,30
+add/drop,drop,Dustin Hopkins,SJ 69er,waivers,"09/11/2024, 08:04:17",37,,2024,31
+add/drop,add,Justin Herbert,freeagents,The Aubrey Show,"09/11/2024, 08:41:29",37,,2024,32
+add/drop,drop,Derek Carr,The Aubrey Show,waivers,"09/11/2024, 08:41:29",37,,2024,33
+add/drop,add,Tank Bigsby,freeagents,McConkey See McConkey Do,"09/11/2024, 10:26:03",37,,2024,34
+add/drop,drop,Blake Corum,McConkey See McConkey Do,waivers,"09/11/2024, 10:26:03",37,,2024,35
+add/drop,add,Colby Parkinson,freeagents,McConkey See McConkey Do,"09/11/2024, 10:26:12",37,,2024,36
+add/drop,drop,Curtis Samuel,McConkey See McConkey Do,waivers,"09/11/2024, 10:26:12",37,,2024,37
+add/drop,add,Demarcus Robinson,freeagents,The Aubrey Show,"09/11/2024, 10:51:59",37,,2024,38
+add/drop,drop,Courtland Sutton,The Aubrey Show,waivers,"09/11/2024, 10:51:59",37,,2024,39
+add/drop,add,Brandin Cooks,freeagents,SJ 69er,"09/11/2024, 20:27:19",37,,2024,40
+add/drop,drop,Matthew Stafford,SJ 69er,waivers,"09/11/2024, 20:27:19",37,,2024,41
+add,add,Indianapolis,freeagents,Puka Napoopoo,"09/11/2024, 21:53:00",37,,2024,42
+add/drop,add,Zach Charbonnet,freeagents,The Aubrey Show,"09/13/2024, 15:09:36",37,,2024,43
+add/drop,drop,Seattle,The Aubrey Show,waivers,"09/13/2024, 15:09:36",37,,2024,44
+add,add,Taysom Hill,freeagents,Puka Napoopoo,"09/14/2024, 12:38:34",37,,2024,45
+add/drop,add,Joshua Palmer,freeagents,The Tightest Ends,"09/14/2024, 15:56:34",37,,2024,46
+add/drop,drop,Dawson Knox,The Tightest Ends,waivers,"09/14/2024, 15:56:34",37,,2024,47
+add,add,Jahan Dotson,freeagents,Bootyhole Brown,"09/15/2024, 08:48:36",37,,2024,48
+add/drop,add,Hunter Henry,freeagents,Eric's Excellent Team,"09/15/2024, 09:14:05",37,,2024,49
+add/drop,drop,Jaylen Warren,Eric's Excellent Team,waivers,"09/15/2024, 09:14:05",37,,2024,50
+add,add,Greg Dortch,freeagents,Bootyhole Brown,"09/15/2024, 09:22:57",37,,2024,51
+drop,drop,Keon Coleman,The Aubrey Show,waivers,"09/15/2024, 15:03:10",37,,2024,52
+add,add,Darnell Mooney,freeagents,The Aubrey Show,"09/15/2024, 16:42:27",37,,2024,53
+drop,drop,Adonai Mitchell,kittle me this,waivers,"09/17/2024, 18:17:35",38,,2024,54
+add/drop,add,Keon Coleman,waivers,Bootyhole Brown,"09/18/2024, 04:25:19",38,,2024,55
+add/drop,drop,Jahan Dotson,Bootyhole Brown,waivers,"09/18/2024, 04:25:19",38,,2024,56
+add/drop,add,Jauan Jennings,waivers,The Aubrey Show,"09/18/2024, 04:25:19",38,,2024,57
+add/drop,drop,Justin Herbert,The Aubrey Show,waivers,"09/18/2024, 04:25:19",38,,2024,58
+add/drop,add,Quentin Johnston,waivers,Bootyhole Brown,"09/18/2024, 04:25:19",38,,2024,59
+add/drop,drop,Greg Dortch,Bootyhole Brown,waivers,"09/18/2024, 04:25:19",38,,2024,60
+add/drop,add,Tampa Bay,waivers,The Aubrey Show,"09/18/2024, 04:25:19",38,,2024,61
+add/drop,drop,Baltimore,The Aubrey Show,waivers,"09/18/2024, 04:25:19",38,,2024,62
+add,add,Jerry Jeudy,waivers,kittle me this,"09/18/2024, 04:25:19",38,,2024,63
+add/drop,add,Carson Steele,waivers,Puka Napoopoo,"09/18/2024, 04:25:19",38,,2024,64
+add/drop,drop,Taysom Hill,Puka Napoopoo,waivers,"09/18/2024, 04:25:19",38,,2024,65
+add/drop,add,Jake Bates,freeagents,jacob’s ass team,"09/18/2024, 08:20:40",38,,2024,66
+add/drop,drop,Jason Sanders,jacob’s ass team,waivers,"09/18/2024, 08:20:40",38,,2024,67
+add,add,Samaje Perine,freeagents,jacob’s ass team,"09/18/2024, 08:20:53",38,,2024,68
+add/drop,add,Kareem Hunt,freeagents,SJ 69er,"09/18/2024, 10:39:07",38,,2024,69
+add/drop,drop,Brandin Cooks,SJ 69er,waivers,"09/18/2024, 10:39:07",38,,2024,70
+drop,drop,Keaton Mitchell,SJ 69er,waivers,"09/18/2024, 10:42:13",38,,2024,71
+add/drop,add,Braelon Allen,freeagents,Child Please,"09/18/2024, 17:45:25",38,,2024,72
+add/drop,drop,Trey Benson,Child Please,waivers,"09/18/2024, 17:45:25",38,,2024,73
+add/drop,add,Mike Gesicki,freeagents,Eric's Excellent Team,"09/19/2024, 08:58:30",38,,2024,74
+add/drop,drop,Alexander Mattison,Eric's Excellent Team,waivers,"09/19/2024, 08:58:30",38,,2024,75
+drop,drop,Hollywood Brown,Puka Napoopoo,waivers,"09/19/2024, 13:38:26",38,,2024,76
+add/drop,add,Las Vegas,freeagents,Puka Napoopoo,"09/19/2024, 13:39:01",38,,2024,77
+add/drop,drop,Indianapolis,Puka Napoopoo,waivers,"09/19/2024, 13:39:01",38,,2024,78
+add,add,Luke McCaffrey,freeagents,Child Please,"09/19/2024, 15:54:44",38,,2024,79
+add/drop,add,Cole Kmet,freeagents,The Tightest Ends,"09/20/2024, 16:23:13",38,,2024,80
+add/drop,drop,Joshua Palmer,The Tightest Ends,waivers,"09/20/2024, 16:23:13",38,,2024,81
+add,add,Derek Carr,freeagents,Puka Napoopoo,"09/21/2024, 13:06:39",38,,2024,82
+add/drop,add,Gabe Davis,freeagents,McConkey See McConkey Do,"09/22/2024, 10:57:24",38,,2024,83
+add/drop,drop,DeAndre Hopkins,McConkey See McConkey Do,waivers,"09/22/2024, 10:57:24",38,,2024,84
+add/drop,add,Adam Thielen,freeagents,McConkey See McConkey Do,"09/22/2024, 11:00:13",38,,2024,85
+add/drop,drop,Tank Bigsby,McConkey See McConkey Do,waivers,"09/22/2024, 11:00:13",38,,2024,86
+add/drop,add,Courtland Sutton,waivers,McConkey See McConkey Do,"09/25/2024, 00:50:12",39,,2024,87
+add/drop,drop,Gabe Davis,McConkey See McConkey Do,waivers,"09/25/2024, 00:50:12",39,,2024,88
+add,add,Minnesota,waivers,McConkey See McConkey Do,"09/25/2024, 00:50:12",39,,2024,89
+add/drop,add,Green Bay,waivers,The Aubrey Show,"09/25/2024, 00:50:12",39,,2024,90
+add/drop,drop,Tampa Bay,The Aubrey Show,waivers,"09/25/2024, 00:50:12",39,,2024,91
+add/drop,add,Andrei Iosivas,waivers,McConkey See McConkey Do,"09/25/2024, 00:50:12",39,,2024,92
+add/drop,drop,Colby Parkinson,McConkey See McConkey Do,waivers,"09/25/2024, 00:50:12",39,,2024,93
+add/drop,add,Rico Dowdle,freeagents,McConkey See McConkey Do,"09/25/2024, 08:59:21",39,,2024,94
+add/drop,drop,Ezekiel Elliott,McConkey See McConkey Do,waivers,"09/25/2024, 08:59:21",39,,2024,95
+add/drop,add,Jason Sanders,freeagents,jacob’s ass team,"09/25/2024, 11:36:09",39,,2024,96
+add/drop,drop,Jake Bates,jacob’s ass team,waivers,"09/25/2024, 11:36:09",39,,2024,97
+add/drop,add,Jakobi Meyers,freeagents,The Tightest Ends,"09/26/2024, 07:31:04",39,,2024,98
+add/drop,drop,Cole Kmet,The Tightest Ends,waivers,"09/26/2024, 07:31:04",39,,2024,99
+add/drop,add,Brayden Narveson,freeagents,SJ 69er,"09/26/2024, 17:12:06",39,,2024,100
+add/drop,drop,Chris Boswell,SJ 69er,waivers,"09/26/2024, 17:12:06",39,,2024,101
+add/drop,add,Cole Kmet,waivers,SJ 69er,"09/28/2024, 00:20:45",39,,2024,102
+add/drop,drop,Isaiah Likely,SJ 69er,waivers,"09/28/2024, 00:20:45",39,,2024,103
+add/drop,add,Alexander Mattison,freeagents,McConkey See McConkey Do,"09/28/2024, 01:38:29",39,,2024,104
+add/drop,drop,Andrei Iosivas,McConkey See McConkey Do,waivers,"09/28/2024, 01:38:29",39,,2024,105
+drop,drop,Quentin Johnston,Bootyhole Brown,waivers,"10/01/2024, 06:41:15",40,,2024,106
+drop,drop,Derek Carr,Puka Napoopoo,waivers,"10/01/2024, 08:09:07",40,,2024,107
+add/drop,add,Denver,waivers,Puka Napoopoo,"10/02/2024, 00:51:13",40,,2024,108
+add/drop,drop,Las Vegas,Puka Napoopoo,waivers,"10/02/2024, 00:51:13",40,,2024,109
+add,add,Sam Darnold,waivers,Puka Napoopoo,"10/02/2024, 00:51:13",40,,2024,110
+add/drop,add,Dontayvion Wicks,waivers,The Tightest Ends,"10/02/2024, 00:51:13",40,,2024,111
+add/drop,drop,Alec Pierce,The Tightest Ends,waivers,"10/02/2024, 00:51:13",40,,2024,112
+add/drop,add,Chicago,waivers,Child Please,"10/02/2024, 00:51:13",40,,2024,113
+add/drop,drop,Houston,Child Please,waivers,"10/02/2024, 00:51:13",40,,2024,114
+add/drop,add,Joe Flacco,freeagents,jacob’s ass team,"10/02/2024, 00:52:35",40,,2024,115
+add/drop,drop,Samaje Perine,jacob’s ass team,waivers,"10/02/2024, 00:52:35",40,,2024,116
+add/drop,add,Justin Fields,freeagents,McConkey See McConkey Do,"10/02/2024, 06:21:34",40,,2024,117
+add/drop,drop,Alexander Mattison,McConkey See McConkey Do,waivers,"10/02/2024, 06:21:34",40,,2024,118
+add/drop,add,Taysom Hill,freeagents,The Aubrey Show,"10/02/2024, 07:04:51",40,,2024,119
+add/drop,drop,Demarcus Robinson,The Aubrey Show,waivers,"10/02/2024, 07:04:51",40,,2024,120
+add/drop,add,Seattle,freeagents,The Aubrey Show,"10/02/2024, 07:05:27",40,,2024,121
+add/drop,drop,Green Bay,The Aubrey Show,waivers,"10/02/2024, 07:05:27",40,,2024,122
+add/drop,add,New England,freeagents,Bootyhole Brown,"10/02/2024, 07:06:14",40,,2024,123
+add/drop,drop,Los Angeles,Bootyhole Brown,waivers,"10/02/2024, 07:06:14",40,,2024,124
+add,add,Xavier Legette,freeagents,SJ 69er,"10/02/2024, 08:34:16",40,,2024,125
+add/drop,add,Josh Downs,freeagents,The Aubrey Show,"10/02/2024, 08:48:36",40,,2024,126
+add/drop,drop,Romeo Doubs,The Aubrey Show,waivers,"10/02/2024, 08:48:36",40,,2024,127
+add/drop,add,Cade Otton,freeagents,The Aubrey Show,"10/03/2024, 16:10:45",40,,2024,128
+add/drop,drop,Taysom Hill,The Aubrey Show,waivers,"10/03/2024, 16:10:45",40,,2024,129
+add,add,Tyler Bass,freeagents,kittle me this,"10/03/2024, 17:27:18",40,,2024,130
+add,add,Trey Sermon,freeagents,Bootyhole Brown,"10/04/2024, 10:48:56",40,,2024,131
+add,add,Alexander Mattison,freeagents,kittle me this,"10/04/2024, 19:55:54",40,,2024,132
+add/drop,add,Washington,freeagents,jacob’s ass team,"10/05/2024, 14:44:49",40,,2024,133
+add/drop,drop,Cleveland,jacob’s ass team,waivers,"10/05/2024, 14:44:49",40,,2024,134
+drop,drop,Adam Thielen,McConkey See McConkey Do,waivers,"10/08/2024, 14:28:18",41,,2024,135
+drop,drop,Trey Sermon,Bootyhole Brown,waivers,"10/08/2024, 18:01:42",41,,2024,136
+drop,drop,Keon Coleman,Bootyhole Brown,waivers,"10/08/2024, 18:02:17",41,,2024,137
+add/drop,add,JuJu Smith-Schuster,waivers,SJ 69er,"10/09/2024, 00:48:33",41,,2024,138
+add/drop,drop,Xavier Legette,SJ 69er,waivers,"10/09/2024, 00:48:33",41,,2024,139
+add/drop,add,Chase McLaughlin,waivers,Puka Napoopoo,"10/09/2024, 00:48:33",41,,2024,140
+add/drop,drop,Detroit,Puka Napoopoo,waivers,"10/09/2024, 00:48:33",41,,2024,141
+add/drop,add,Tucker Kraft,waivers,SJ 69er,"10/09/2024, 00:48:33",41,,2024,142
+add/drop,drop,Cole Kmet,SJ 69er,waivers,"10/09/2024, 00:48:33",41,,2024,143
+add/drop,add,Tank Bigsby,waivers,McConkey See McConkey Do,"10/09/2024, 00:48:33",41,,2024,144
+add/drop,drop,Kansas City,McConkey See McConkey Do,waivers,"10/09/2024, 00:48:33",41,,2024,145
+add/drop,add,Tyrone Tracy Jr.,waivers,The Aubrey Show,"10/09/2024, 00:48:33",41,,2024,146
+add/drop,drop,Jauan Jennings,The Aubrey Show,waivers,"10/09/2024, 00:48:33",41,,2024,147
+add/drop,add,Philadelphia,waivers,Bootyhole Brown,"10/09/2024, 00:48:33",41,,2024,148
+add/drop,drop,New England,Bootyhole Brown,waivers,"10/09/2024, 00:48:33",41,,2024,149
+add/drop,add,Tyler Allgeier,waivers,jacob’s ass team,"10/09/2024, 00:48:33",41,,2024,150
+add/drop,drop,Tyjae Spears,jacob’s ass team,waivers,"10/09/2024, 00:48:33",41,,2024,151
+drop,drop,Rashee Rice,SJ 69er,waivers,"10/09/2024, 00:50:27",41,,2024,152
+add,add,Matthew Wright,freeagents,McConkey See McConkey Do,"10/09/2024, 03:44:54",41,,2024,153
+add,add,Los Angeles,freeagents,The Tightest Ends,"10/09/2024, 07:52:26",41,,2024,154
+add/drop,add,Kirk Cousins,freeagents,The Aubrey Show,"10/09/2024, 08:01:24",41,,2024,155
+add/drop,drop,Cade Otton,The Aubrey Show,waivers,"10/09/2024, 08:01:24",41,,2024,156
+add/drop,add,Houston,freeagents,The Aubrey Show,"10/09/2024, 08:01:36",41,,2024,157
+add/drop,drop,Seattle,The Aubrey Show,waivers,"10/09/2024, 08:01:36",41,,2024,158
+add/drop,add,Cairo Santos,freeagents,jacob’s ass team,"10/09/2024, 10:13:37",41,,2024,159
+add/drop,drop,Jason Sanders,jacob’s ass team,waivers,"10/09/2024, 10:13:37",41,,2024,160
+add/drop,add,Ray-Ray McCloud III,freeagents,The Aubrey Show,"10/09/2024, 14:47:05",41,,2024,161
+add/drop,drop,Tyrone Tracy Jr.,The Aubrey Show,waivers,"10/09/2024, 14:47:05",41,,2024,162
+add/drop,add,Atlanta,freeagents,Child Please,"10/09/2024, 15:28:47",41,,2024,163
+add/drop,drop,Chicago,Child Please,waivers,"10/09/2024, 15:28:47",41,,2024,164
+add/drop,add,Tyjae Spears,waivers,The Tightest Ends,"10/11/2024, 00:17:10",41,,2024,165
+add/drop,drop,Zamir White,The Tightest Ends,waivers,"10/11/2024, 00:17:10",41,,2024,166
+add/drop,add,Cole Kmet,waivers,The Tightest Ends,"10/11/2024, 00:17:10",41,,2024,167
+add/drop,drop,Dallas,The Tightest Ends,waivers,"10/11/2024, 00:17:10",41,,2024,168
+add,add,Darius Slayton,freeagents,Bootyhole Brown,"10/11/2024, 11:48:59",41,,2024,169
+add/drop,add,Trey Sermon,freeagents,Puka Napoopoo,"10/11/2024, 17:33:08",41,,2024,170
+add/drop,drop,Carson Steele,Puka Napoopoo,waivers,"10/11/2024, 17:33:08",41,,2024,171
+add/drop,add,Antonio Gibson,freeagents,The Aubrey Show,"10/12/2024, 14:37:58",41,,2024,172
+add/drop,drop,Zach Charbonnet,The Aubrey Show,waivers,"10/12/2024, 14:37:58",41,,2024,173
+add,add,Jalen Tolbert,freeagents,SJ 69er,"10/13/2024, 00:45:04",41,,2024,174
+add/drop,add,Ty Johnson,freeagents,SJ 69er,"10/14/2024, 15:58:08",42,,2024,175
+add/drop,drop,Jalen Tolbert,SJ 69er,waivers,"10/14/2024, 15:58:08",42,,2024,176
+drop,drop,Ty Johnson,SJ 69er,waivers,"10/15/2024, 01:24:16",42,,2024,177
+drop,drop,Brayden Narveson,SJ 69er,waivers,"10/15/2024, 18:34:15",42,,2024,178
+drop,drop,Tucker Kraft,SJ 69er,waivers,"10/15/2024, 18:34:42",42,,2024,179
+add/drop,add,Cincinnati,waivers,The Tightest Ends,"10/16/2024, 00:48:26",42,,2024,180
+add/drop,drop,Los Angeles,The Tightest Ends,waivers,"10/16/2024, 00:48:26",42,,2024,181
+add/drop,add,DeMario Douglas,waivers,The Aubrey Show,"10/16/2024, 00:48:26",42,,2024,182
+add/drop,drop,Ray-Ray McCloud III,The Aubrey Show,waivers,"10/16/2024, 00:48:26",42,,2024,183
+add/drop,add,Clyde Edwards-Helaire,waivers,The Tightest Ends,"10/16/2024, 00:48:26",42,,2024,184
+add/drop,drop,Dontayvion Wicks,The Tightest Ends,waivers,"10/16/2024, 00:48:26",42,,2024,185
+add/drop,add,Colby Parkinson,waivers,Puka Napoopoo,"10/16/2024, 00:48:26",42,,2024,186
+add/drop,drop,Trey Sermon,Puka Napoopoo,waivers,"10/16/2024, 00:48:26",42,,2024,187
+add/drop,add,Jason Myers,waivers,The Aubrey Show,"10/16/2024, 00:48:26",42,,2024,188
+add/drop,drop,Antonio Gibson,The Aubrey Show,waivers,"10/16/2024, 00:48:26",42,,2024,189
+add/drop,add,New Orleans,waivers,Child Please,"10/16/2024, 00:48:26",42,,2024,190
+add/drop,drop,Atlanta,Child Please,waivers,"10/16/2024, 00:48:26",42,,2024,191
+add/drop,add,Tyrone Tracy Jr.,waivers,kittle me this,"10/16/2024, 00:48:26",42,,2024,192
+add/drop,drop,Jake Elliott,kittle me this,waivers,"10/16/2024, 00:48:26",42,,2024,193
+add,add,Austin Seibert,freeagents,SJ 69er,"10/16/2024, 02:44:51",42,,2024,194
+trade,trade,DeVonta Smith,Eric's Excellent Team,SJ 69er,"10/17/2024, 00:16:22",42,,2024,195
+trade,trade,Tee Higgins,Eric's Excellent Team,SJ 69er,"10/17/2024, 00:16:22",42,,2024,196
+trade,trade,Stefon Diggs,SJ 69er,Eric's Excellent Team,"10/17/2024, 00:16:22",42,,2024,197
+add/drop,add,Tucker Kraft,freeagents,The Aubrey Show,"10/17/2024, 12:41:10",42,,2024,198
+add/drop,drop,Kirk Cousins,The Aubrey Show,waivers,"10/17/2024, 12:41:10",42,,2024,199
+add/drop,add,Los Angeles,freeagents,The Aubrey Show,"10/17/2024, 14:50:46",42,,2024,200
+add/drop,drop,Houston,The Aubrey Show,waivers,"10/17/2024, 14:50:46",42,,2024,201
+add/drop,add,Cameron Dicker,freeagents,The Aubrey Show,"10/17/2024, 14:51:37",42,,2024,202
+add/drop,drop,Jason Myers,The Aubrey Show,waivers,"10/17/2024, 14:51:37",42,,2024,203
+add,add,Trey Sermon,freeagents,Bootyhole Brown,"10/18/2024, 11:02:23",42,,2024,204
+trade,trade,Travis Etienne Jr.,The Tightest Ends,Child Please,"10/19/2024, 00:23:43",42,,2024,205
+trade,trade,Jakobi Meyers,The Tightest Ends,Child Please,"10/19/2024, 00:23:43",42,,2024,206
+trade,trade,Tyreek Hill,The Tightest Ends,Child Please,"10/19/2024, 00:23:43",42,,2024,207
+trade,trade,Javonte Williams,Child Please,The Tightest Ends,"10/19/2024, 00:23:43",42,,2024,208
+trade,trade,Xavier Worthy,Child Please,The Tightest Ends,"10/19/2024, 00:23:43",42,,2024,209
+trade,trade,Brock Bowers,Child Please,The Tightest Ends,"10/19/2024, 00:23:43",42,,2024,210
+drop,drop,Joe Flacco,jacob’s ass team,waivers,"10/19/2024, 16:30:00",42,,2024,211
+add/drop,add,Jake Elliott,freeagents,jacob’s ass team,"10/19/2024, 16:30:32",42,,2024,212
+add/drop,drop,Cairo Santos,jacob’s ass team,waivers,"10/19/2024, 16:30:32",42,,2024,213
+drop,drop,Justin Fields,McConkey See McConkey Do,waivers,"10/19/2024, 17:17:12",42,,2024,214
+add/drop,add,Jake Bates,freeagents,McConkey See McConkey Do,"10/19/2024, 17:19:02",42,,2024,215
+add/drop,drop,Matthew Wright,McConkey See McConkey Do,waivers,"10/19/2024, 17:19:02",42,,2024,216
+add/drop,add,Jordan Whittington,freeagents,SJ 69er,"10/20/2024, 12:20:38",42,,2024,217
+add/drop,drop,Khalil Shakir,SJ 69er,waivers,"10/20/2024, 12:20:38",42,,2024,218
+drop,drop,Jerome Ford,Bootyhole Brown,waivers,"10/20/2024, 13:49:04",42,,2024,219
+drop,drop,Jordan Whittington,SJ 69er,waivers,"10/22/2024, 09:13:00",43,,2024,220
+drop,drop,Devin Singletary,SJ 69er,waivers,"10/22/2024, 09:14:21",43,,2024,221
+drop,drop,Trey Sermon,Bootyhole Brown,waivers,"10/22/2024, 20:13:28",43,,2024,222
+add/drop,add,Detroit,waivers,The Aubrey Show,"10/23/2024, 00:51:13",43,,2024,223
+add/drop,drop,Los Angeles,The Aubrey Show,waivers,"10/23/2024, 00:51:13",43,,2024,224
+add,add,Bo Nix,waivers,SJ 69er,"10/23/2024, 00:51:13",43,,2024,225
+add,add,Romeo Doubs,waivers,Bootyhole Brown,"10/23/2024, 00:51:13",43,,2024,226
+add/drop,add,Jauan Jennings,waivers,jacob’s ass team,"10/23/2024, 00:51:13",43,,2024,227
+add/drop,drop,Tyler Allgeier,jacob’s ass team,waivers,"10/23/2024, 00:51:13",43,,2024,228
+add/drop,add,Jalen McMillan,waivers,The Aubrey Show,"10/23/2024, 00:51:14",43,,2024,229
+add/drop,drop,Cameron Dicker,The Aubrey Show,waivers,"10/23/2024, 00:51:14",43,,2024,230
+add/drop,add,DeAndre Hopkins,freeagents,Bootyhole Brown,"10/23/2024, 06:00:30",43,,2024,231
+add/drop,drop,Darius Slayton,Bootyhole Brown,waivers,"10/23/2024, 06:00:30",43,,2024,232
+add/drop,add,Kansas City,freeagents,Bootyhole Brown,"10/23/2024, 06:00:59",43,,2024,233
+add/drop,drop,Philadelphia,Bootyhole Brown,waivers,"10/23/2024, 06:00:59",43,,2024,234
+add/drop,add,Cade Otton,freeagents,Eric's Excellent Team,"10/23/2024, 06:17:52",43,,2024,235
+add/drop,drop,Mike Gesicki,Eric's Excellent Team,waivers,"10/23/2024, 06:17:52",43,,2024,236
+add/drop,add,Chris Boswell,freeagents,Eric's Excellent Team,"10/23/2024, 06:19:37",43,,2024,237
+add/drop,drop,Evan McPherson,Eric's Excellent Team,waivers,"10/23/2024, 06:19:37",43,,2024,238
+add/drop,add,Baltimore,freeagents,Child Please,"10/23/2024, 07:30:43",43,,2024,239
+add/drop,drop,New Orleans,Child Please,waivers,"10/23/2024, 07:30:43",43,,2024,240
+drop,drop,JuJu Smith-Schuster,SJ 69er,waivers,"10/23/2024, 09:45:51",43,,2024,241
+add,add,Tua Tagovailoa,freeagents,SJ 69er,"10/23/2024, 09:45:57",43,,2024,242
+add,add,Khalil Shakir,freeagents,SJ 69er,"10/23/2024, 09:46:41",43,,2024,243
+add/drop,add,Los Angeles,freeagents,SJ 69er,"10/23/2024, 09:54:33",43,,2024,244
+add/drop,drop,New York,SJ 69er,waivers,"10/23/2024, 09:54:33",43,,2024,245
+add/drop,add,Cedric Tillman,freeagents,Child Please,"10/24/2024, 08:51:53",43,,2024,246
+add/drop,drop,Luke McCaffrey,Child Please,waivers,"10/24/2024, 08:51:53",43,,2024,247
+drop,drop,Brandon Aiyuk,Puka Napoopoo,waivers,"10/24/2024, 11:03:24",43,,2024,248
+add,add,Rashod Bateman,freeagents,Puka Napoopoo,"10/24/2024, 11:04:31",43,,2024,249
+add/drop,add,Dalvin Cook,freeagents,Eric's Excellent Team,"10/26/2024, 12:13:14",43,,2024,250
+add/drop,drop,Calvin Ridley,Eric's Excellent Team,waivers,"10/26/2024, 12:13:14",43,,2024,251
+trade,trade,Davante Adams,The Tightest Ends,Bootyhole Brown,"10/29/2024, 00:18:00",44,,2024,252
+trade,trade,David Montgomery,Bootyhole Brown,The Tightest Ends,"10/29/2024, 00:18:00",44,,2024,253
+drop,drop,Rashod Bateman,Puka Napoopoo,waivers,"10/29/2024, 07:51:42",44,,2024,254
+drop,drop,Dalvin Cook,Eric's Excellent Team,waivers,"10/29/2024, 09:00:36",44,,2024,255
+add/drop,add,Isaac Guerendo,waivers,Child Please,"10/30/2024, 00:50:39",44,,2024,256
+add/drop,drop,Ja'Lynn Polk,Child Please,waivers,"10/30/2024, 00:50:39",44,,2024,257
+add,add,New Orleans,freeagents,Eric's Excellent Team,"10/30/2024, 06:16:27",44,,2024,258
+add,add,Cameron Dicker,freeagents,Eric's Excellent Team,"10/30/2024, 06:18:07",44,,2024,259
+add,add,Keon Coleman,freeagents,Eric's Excellent Team,"10/30/2024, 06:19:26",44,,2024,260
+add/drop,add,Calvin Ridley,freeagents,Bootyhole Brown,"10/30/2024, 18:16:17",44,,2024,261
+add/drop,drop,Christian Watson,Bootyhole Brown,waivers,"10/30/2024, 18:16:17",44,,2024,262
+add,add,Adam Thielen,freeagents,Eric's Excellent Team,"10/31/2024, 09:50:56",44,,2024,263
+drop,drop,Stefon Diggs,Eric's Excellent Team,waivers,"10/31/2024, 13:59:10",44,,2024,264
+add,add,Xavier Legette,freeagents,Eric's Excellent Team,"10/31/2024, 13:59:41",44,,2024,265
+drop,drop,Tua Tagovailoa,SJ 69er,waivers,"10/31/2024, 14:02:05",44,,2024,266
+drop,drop,Rashid Shaheed,kittle me this,waivers,"10/31/2024, 16:20:43",44,,2024,267
+drop,drop,Dalton Schultz,kittle me this,waivers,"10/31/2024, 16:21:12",44,,2024,268
+add,add,Philadelphia,freeagents,kittle me this,"10/31/2024, 16:21:27",44,,2024,269
+drop,drop,Christian Kirk,kittle me this,waivers,"10/31/2024, 16:21:56",44,,2024,270
+add,add,Zach Ertz,freeagents,kittle me this,"10/31/2024, 16:22:23",44,,2024,271
+add/drop,add,Tennessee,freeagents,The Aubrey Show,"10/31/2024, 17:13:31",44,,2024,272
+add/drop,drop,DeMario Douglas,The Aubrey Show,waivers,"10/31/2024, 17:13:31",44,,2024,273
+add,add,Jalen Coker,freeagents,Bootyhole Brown,"11/01/2024, 13:14:34",44,,2024,274
+drop,drop,Chris Godwin Jr.,Bootyhole Brown,waivers,"11/01/2024, 13:14:47",44,,2024,275
+add,add,Elijah Moore,freeagents,Bootyhole Brown,"11/01/2024, 13:15:16",44,,2024,276
+add/drop,add,Demarcus Robinson,freeagents,Puka Napoopoo,"11/03/2024, 09:46:30",44,,2024,277
+add/drop,drop,Colby Parkinson,Puka Napoopoo,waivers,"11/03/2024, 09:46:30",44,,2024,278
+drop,drop,Bo Nix,SJ 69er,waivers,"11/05/2024, 10:56:31",45,,2024,279
+drop,drop,Clyde Edwards-Helaire,The Tightest Ends,waivers,"11/05/2024, 10:58:03",45,,2024,280
+drop,drop,New Orleans,Eric's Excellent Team,waivers,"11/05/2024, 18:07:16",45,,2024,281
+drop,drop,Cameron Dicker,Eric's Excellent Team,waivers,"11/05/2024, 18:07:20",45,,2024,282
+add,add,Matthew Stafford,waivers,SJ 69er,"11/06/2024, 00:53:39",45,,2024,283
+add,add,Ray-Ray McCloud III,freeagents,Eric's Excellent Team,"11/06/2024, 07:24:22",45,,2024,284
+drop,drop,Philadelphia,kittle me this,waivers,"11/06/2024, 08:53:01",45,,2024,285
+add,add,Jalen Tolbert,freeagents,kittle me this,"11/06/2024, 09:04:58",45,,2024,286
+add,add,Quentin Johnston,freeagents,Eric's Excellent Team,"11/06/2024, 09:06:33",45,,2024,287
+drop,drop,Isaac Guerendo,Child Please,waivers,"11/06/2024, 12:20:56",45,,2024,288
+add/drop,add,Chicago,freeagents,Child Please,"11/06/2024, 12:21:11",45,,2024,289
+add/drop,drop,Baltimore,Child Please,waivers,"11/06/2024, 12:21:11",45,,2024,290
+drop,drop,Jalen Coker,Bootyhole Brown,waivers,"11/06/2024, 21:06:29",45,,2024,291
+add,add,Keaton Mitchell,freeagents,Child Please,"11/07/2024, 10:58:52",45,,2024,292
+add/drop,add,Atlanta,freeagents,The Aubrey Show,"11/07/2024, 14:36:11",45,,2024,293
+add/drop,drop,Tennessee,The Aubrey Show,waivers,"11/07/2024, 14:36:11",45,,2024,294
+add/drop,add,New York,freeagents,The Tightest Ends,"11/07/2024, 15:28:32",45,,2024,295
+add/drop,drop,Cincinnati,The Tightest Ends,waivers,"11/07/2024, 15:28:32",45,,2024,296
+drop,drop,Zack Moss,SJ 69er,waivers,"11/07/2024, 20:07:39",45,,2024,297
+drop,drop,Keaton Mitchell,Child Please,freeagents,"11/07/2024, 22:13:21",45,,2024,298
+drop,drop,Alexander Mattison,kittle me this,waivers,"11/10/2024, 09:53:29",45,,2024,299
+add/drop,add,Chad Ryland,freeagents,SJ 69er,"11/10/2024, 09:55:45",45,,2024,300
+add/drop,drop,Austin Seibert,SJ 69er,waivers,"11/10/2024, 09:55:45",45,,2024,301
+add,add,Tutu Atwell,freeagents,The Tightest Ends,"11/10/2024, 16:27:56",45,,2024,302
+trade,trade,Chase Brown,The Tightest Ends,SJ 69er,"11/12/2024, 00:21:43",46,,2024,303
+trade,trade,Cole Kmet,The Tightest Ends,SJ 69er,"11/12/2024, 00:21:43",46,,2024,304
+trade,trade,Deebo Samuel,SJ 69er,The Tightest Ends,"11/12/2024, 00:21:43",46,,2024,305
+drop,drop,Tutu Atwell,The Tightest Ends,waivers,"11/12/2024, 08:40:15",46,,2024,306
+drop,drop,Dak Prescott,Puka Napoopoo,waivers,"11/12/2024, 12:35:06",46,,2024,307
+drop,drop,Elijah Moore,Bootyhole Brown,waivers,"11/12/2024, 12:35:37",46,,2024,308
+add/drop,add,Houston,waivers,Bootyhole Brown,"11/13/2024, 00:53:48",46,,2024,309
+add/drop,drop,Kansas City,Bootyhole Brown,waivers,"11/13/2024, 00:53:48",46,,2024,310
+add,add,Alexander Mattison,waivers,The Tightest Ends,"11/13/2024, 00:53:48",46,,2024,311
+add,add,Audric Estime,waivers,Puka Napoopoo,"11/13/2024, 00:53:48",46,,2024,312
+add/drop,add,Miami,freeagents,Child Please,"11/13/2024, 06:09:56",46,,2024,313
+add/drop,drop,Chicago,Child Please,waivers,"11/13/2024, 06:09:56",46,,2024,314
+drop,drop,Ray-Ray McCloud III,Eric's Excellent Team,waivers,"11/13/2024, 07:28:09",46,,2024,315
+add/drop,add,Justin Herbert,freeagents,Eric's Excellent Team,"11/13/2024, 07:28:58",46,,2024,316
+add/drop,drop,Xavier Legette,Eric's Excellent Team,waivers,"11/13/2024, 07:28:58",46,,2024,317
+add/drop,add,New York,freeagents,The Tightest Ends,"11/13/2024, 07:32:22",46,,2024,318
+add/drop,drop,New York,The Tightest Ends,waivers,"11/13/2024, 07:32:22",46,,2024,319
+add/drop,add,Cameron Dicker,freeagents,SJ 69er,"11/14/2024, 10:44:07",46,,2024,320
+add/drop,drop,Chad Ryland,SJ 69er,waivers,"11/14/2024, 10:44:07",46,,2024,321
+add/drop,add,Evan McPherson,freeagents,Puka Napoopoo,"11/14/2024, 15:37:43",46,,2024,322
+add/drop,drop,Harrison Butker,Puka Napoopoo,waivers,"11/14/2024, 15:37:43",46,,2024,323
+add/drop,add,Jonnu Smith,freeagents,Puka Napoopoo,"11/14/2024, 15:39:02",46,,2024,324
+add/drop,drop,Buffalo,Puka Napoopoo,waivers,"11/14/2024, 15:39:02",46,,2024,325
+add/drop,add,Tampa Bay,freeagents,Child Please,"11/18/2024, 07:37:54",47,,2024,326
+add/drop,drop,Caleb Williams,Child Please,waivers,"11/18/2024, 07:37:54",47,,2024,327
+drop,drop,Gus Edwards,kittle me this,waivers,"11/19/2024, 22:12:56",47,,2024,328
+add/drop,add,Austin Seibert,waivers,Child Please,"11/20/2024, 01:02:27",47,,2024,329
+add/drop,drop,Younghoe Koo,Child Please,waivers,"11/20/2024, 01:02:27",47,,2024,330
+add/drop,add,Arizona,waivers,The Tightest Ends,"11/20/2024, 01:02:27",47,,2024,331
+add/drop,drop,New York,The Tightest Ends,waivers,"11/20/2024, 01:02:27",47,,2024,332
+add/drop,add,Russell Wilson,waivers,Child Please,"11/20/2024, 01:02:27",47,,2024,333
+add/drop,drop,Miami,Child Please,waivers,"11/20/2024, 01:02:27",47,,2024,334
+add/drop,add,Bo Nix,waivers,The Aubrey Show,"11/20/2024, 01:02:27",47,,2024,335
+add/drop,drop,Jalen McMillan,The Aubrey Show,waivers,"11/20/2024, 01:02:27",47,,2024,336
+add,add,Jason Sanders,waivers,kittle me this,"11/20/2024, 01:02:27",47,,2024,337
+add,add,Roschon Johnson,freeagents,Bootyhole Brown,"11/21/2024, 10:58:17",47,,2024,338
+add/drop,add,Christian Watson,freeagents,SJ 69er,"11/21/2024, 17:05:57",47,,2024,339
+add/drop,drop,Cole Kmet,SJ 69er,waivers,"11/21/2024, 17:05:57",47,,2024,340
+add/drop,add,Kansas City,freeagents,SJ 69er,"11/21/2024, 17:07:47",47,,2024,341
+add/drop,drop,Los Angeles,SJ 69er,waivers,"11/21/2024, 17:07:47",47,,2024,342
+add/drop,add,Ameer Abdullah,freeagents,Puka Napoopoo,"11/22/2024, 14:51:12",47,,2024,343
+add/drop,drop,Audric Estime,Puka Napoopoo,waivers,"11/22/2024, 14:51:12",47,,2024,344
+add/drop,add,DeMario Douglas,freeagents,SJ 69er,"11/24/2024, 09:11:59",47,,2024,345
+add/drop,drop,Jordan Mason,SJ 69er,waivers,"11/24/2024, 09:11:59",47,,2024,346
+add/drop,add,Dallas,waivers,The Tightest Ends,"11/27/2024, 00:38:21",48,,2024,347
+add/drop,drop,Arizona,The Tightest Ends,waivers,"11/27/2024, 00:38:21",48,,2024,348
+add/drop,add,Younghoe Koo,freeagents,Child Please,"11/27/2024, 18:56:32",48,,2024,349
+add/drop,drop,Austin Seibert,Child Please,waivers,"11/27/2024, 18:56:32",48,,2024,350
+drop,drop,Ameer Abdullah,Puka Napoopoo,waivers,"11/28/2024, 03:30:11",48,,2024,351
+add/drop,add,Seattle,freeagents,The Tightest Ends,"11/28/2024, 17:34:54",48,,2024,352
+add/drop,drop,Dallas,The Tightest Ends,waivers,"11/28/2024, 17:34:54",48,,2024,353
+add/drop,add,Matthew Wright,freeagents,Child Please,"11/29/2024, 06:11:37",48,,2024,354
+add/drop,drop,Younghoe Koo,Child Please,waivers,"11/29/2024, 06:11:37",48,,2024,355
+add/drop,add,Jaylen Warren,freeagents,Bootyhole Brown,"11/29/2024, 22:03:18",48,,2024,356
+add/drop,drop,Romeo Doubs,Bootyhole Brown,waivers,"11/29/2024, 22:03:18",48,,2024,357
+drop,drop,Jake Moody,McConkey See McConkey Do,waivers,"12/03/2024, 20:56:33",49,,2024,358
+add/drop,add,New Orleans,waivers,The Tightest Ends,"12/04/2024, 01:11:23",49,,2024,359
+add/drop,drop,Seattle,The Tightest Ends,waivers,"12/04/2024, 01:11:23",49,,2024,360
+add/drop,add,Isaac Guerendo,waivers,Eric's Excellent Team,"12/04/2024, 01:11:23",49,,2024,361
+add/drop,drop,Quentin Johnston,Eric's Excellent Team,waivers,"12/04/2024, 01:11:23",49,,2024,362
+add/drop,add,Tua Tagovailoa,freeagents,The Tightest Ends,"12/04/2024, 06:28:27",49,,2024,363
+add/drop,drop,Raheem Mostert,The Tightest Ends,waivers,"12/04/2024, 06:28:27",49,,2024,364
+drop,drop,Roschon Johnson,Bootyhole Brown,waivers,"12/04/2024, 06:33:03",49,,2024,365
+add/drop,add,Philadelphia,freeagents,Bootyhole Brown,"12/04/2024, 06:33:16",49,,2024,366
+add/drop,drop,Houston,Bootyhole Brown,waivers,"12/04/2024, 06:33:16",49,,2024,367
+add/drop,add,Brandon McManus,freeagents,Bootyhole Brown,"12/04/2024, 06:33:32",49,,2024,368
+add/drop,drop,Ka'imi Fairbairn,Bootyhole Brown,waivers,"12/04/2024, 06:33:32",49,,2024,369
+add/drop,add,Daniel Carlson,freeagents,The Tightest Ends,"12/04/2024, 06:38:57",49,,2024,370
+add/drop,drop,Tyjae Spears,The Tightest Ends,waivers,"12/04/2024, 06:38:57",49,,2024,371
+drop,drop,Jason Sanders,kittle me this,waivers,"12/04/2024, 12:01:46",49,,2024,372
+add,add,Marquez Valdes-Scantling,freeagents,kittle me this,"12/04/2024, 12:04:17",49,,2024,373
+add,add,Cincinnati,freeagents,Puka Napoopoo,"12/06/2024, 18:28:26",49,,2024,374
+add/drop,add,Tennessee,freeagents,Puka Napoopoo,"12/06/2024, 18:29:06",49,,2024,375
+add/drop,drop,Cincinnati,Puka Napoopoo,freeagents,"12/06/2024, 18:29:06",49,,2024,376
+add/drop,add,Nick Westbrook-Ikhine,freeagents,McConkey See McConkey Do,"12/07/2024, 11:39:36",49,,2024,377
+add/drop,drop,Tank Bigsby,McConkey See McConkey Do,waivers,"12/07/2024, 11:39:36",49,,2024,378
+add/drop,add,Zach Charbonnet,freeagents,McConkey See McConkey Do,"12/07/2024, 11:40:08",49,,2024,379
+add/drop,drop,Pat Freiermuth,McConkey See McConkey Do,waivers,"12/07/2024, 11:40:08",49,,2024,380
+add,add,Gus Edwards,freeagents,The Aubrey Show,"12/07/2024, 15:03:32",49,,2024,381
+add,add,Will Dissly,freeagents,Bootyhole Brown,"12/08/2024, 05:44:13",49,,2024,382
+drop,drop,Allen Lazard,Eric's Excellent Team,waivers,"12/09/2024, 06:37:44",50,,2024,383
+add/drop,add,Ka'imi Fairbairn,waivers,Puka Napoopoo,"12/11/2024, 00:59:21",50,,2024,384
+add/drop,drop,Diontae Johnson,Puka Napoopoo,waivers,"12/11/2024, 00:59:21",50,,2024,385
+add/drop,add,Patrick Taylor Jr.,waivers,Child Please,"12/11/2024, 00:59:21",50,,2024,386
+add/drop,drop,Jonathon Brooks,Child Please,waivers,"12/11/2024, 00:59:21",50,,2024,387
+add/drop,add,Baltimore,waivers,Puka Napoopoo,"12/11/2024, 00:59:21",50,,2024,388
+add/drop,drop,Tennessee,Puka Napoopoo,waivers,"12/11/2024, 00:59:21",50,,2024,389
+add/drop,add,Pat Freiermuth,freeagents,Bootyhole Brown,"12/14/2024, 20:14:25",50,,2024,390
+add/drop,drop,Will Dissly,Bootyhole Brown,waivers,"12/14/2024, 20:14:25",50,,2024,391
+drop,drop,Nick Chubb,McConkey See McConkey Do,waivers,"12/16/2024, 17:05:26",51,,2024,392
+add/drop,add,Chad Ryland,waivers,Child Please,"12/18/2024, 00:50:56",51,,2024,393
+add/drop,drop,Matthew Wright,Child Please,waivers,"12/18/2024, 00:50:56",51,,2024,394
+add/drop,add,Green Bay,freeagents,Child Please,"12/18/2024, 10:43:55",51,,2024,395
+add/drop,drop,Patrick Taylor Jr.,Child Please,waivers,"12/18/2024, 10:43:55",51,,2024,396
+add/drop,add,Brenton Strange,freeagents,Eric's Excellent Team,"12/18/2024, 11:53:06",51,,2024,397
+add/drop,drop,Evan Engram,Eric's Excellent Team,waivers,"12/18/2024, 11:53:06",51,,2024,398
+add/drop,add,Buffalo,freeagents,Bootyhole Brown,"12/18/2024, 12:14:10",51,,2024,399
+add/drop,drop,Jaylen Warren,Bootyhole Brown,waivers,"12/18/2024, 12:14:10",51,,2024,400
+add/drop,add,Kendre Miller,freeagents,Child Please,"12/19/2024, 14:33:19",51,,2024,401
+add/drop,drop,Russell Wilson,Child Please,waivers,"12/19/2024, 14:33:19",51,,2024,402
+add/drop,add,Patrick Taylor Jr.,freeagents,Child Please,"12/20/2024, 06:01:18",51,,2024,403
+add/drop,drop,Tampa Bay,Child Please,waivers,"12/20/2024, 06:01:18",51,,2024,404
+add/drop,add,Indianapolis,freeagents,Eric's Excellent Team,"12/21/2024, 13:29:41",51,,2024,405
+add/drop,drop,Cade Otton,Eric's Excellent Team,waivers,"12/21/2024, 13:29:41",51,,2024,406
+add,add,Noah Fant,freeagents,McConkey See McConkey Do,"12/21/2024, 19:17:03",51,,2024,407
+add/drop,add,Will Reichard,waivers,Eric's Excellent Team,"12/25/2024, 00:51:00",52,,2024,408
+add/drop,drop,Keon Coleman,Eric's Excellent Team,waivers,"12/25/2024, 00:51:00",52,,2024,409
+add/drop,add,Jalen McMillan,waivers,Bootyhole Brown,"12/25/2024, 00:51:00",52,,2024,410
+add/drop,drop,Buffalo,Bootyhole Brown,waivers,"12/25/2024, 00:51:00",52,,2024,411
+add/drop,add,Miami,freeagents,Child Please,"12/25/2024, 11:17:06",52,,2024,412
+add/drop,drop,Green Bay,Child Please,waivers,"12/25/2024, 11:17:06",52,,2024,413
+add/drop,add,Zane Gonzalez,freeagents,Child Please,"12/25/2024, 11:17:35",52,,2024,414
+add/drop,drop,Chad Ryland,Child Please,waivers,"12/25/2024, 11:17:35",52,,2024,415
+add/drop,add,Olamide Zaccheaus,freeagents,Eric's Excellent Team,"12/25/2024, 21:54:55",52,,2024,416
+add/drop,drop,Brenton Strange,Eric's Excellent Team,waivers,"12/25/2024, 21:54:55",52,,2024,417
+add/drop,add,Brandin Cooks,freeagents,Bootyhole Brown,"12/27/2024, 10:06:59",52,,2024,418
+add/drop,drop,DeAndre Hopkins,Bootyhole Brown,waivers,"12/27/2024, 10:06:59",52,,2024,419
+add/drop,add,Tyjae Spears,freeagents,Bootyhole Brown,"12/27/2024, 10:07:18",52,,2024,420
+add/drop,drop,Pat Freiermuth,Bootyhole Brown,waivers,"12/27/2024, 10:07:18",52,,2024,421
+add/drop,add,Quentin Johnston,freeagents,Bootyhole Brown,"12/27/2024, 10:13:42",52,,2024,422
+add/drop,drop,Tyjae Spears,Bootyhole Brown,freeagents,"12/27/2024, 10:13:42",52,,2024,423
+add/drop,add,Jerome Ford,freeagents,The Aubrey Show,"12/27/2024, 13:15:24",52,,2024,424
+add/drop,drop,Gus Edwards,The Aubrey Show,waivers,"12/27/2024, 13:15:24",52,,2024,425
+add,add,Raheem Blackshear,freeagents,Eric's Excellent Team,"12/28/2024, 09:50:57",52,,2024,426
+add/drop,add,Tyjae Spears,freeagents,Eric's Excellent Team,"12/28/2024, 09:51:33",52,,2024,427
+add/drop,drop,Olamide Zaccheaus,Eric's Excellent Team,waivers,"12/28/2024, 09:51:33",52,,2024,428

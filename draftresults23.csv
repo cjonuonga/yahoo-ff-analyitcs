@@ -1,0 +1,121 @@
+pick,round,manager,player,pos
+1,1,jeremiah,Justin Jefferson,WR
+2,1,Hazy-G,Ja'Marr Chase,WR
+3,1,RJ,Christian McCaffrey,RB
+4,1,Caleb,Austin Ekeler,RB
+5,1,Esteban,Tyreek Hill,WR
+6,1,Matthew,Stefon Diggs,WR
+7,1,--hidden--,Nick Chubb,RB
+8,1,Jacob,Travis Kelce,TE
+9,2,Jacob,Garrett Wilson,WR
+10,2,--hidden--,Bijan Robinson,RB
+11,2,Matthew,Saquon Barkley,RB
+12,2,Esteban,Derrick Henry,RB
+13,2,Caleb,A.J. Brown,WR
+14,2,RJ,Tony Pollard,RB
+15,2,Hazy-G,Josh Jacobs,RB
+16,2,jeremiah,CeeDee Lamb,WR
+17,3,jeremiah,Jalen Hurts,QB
+18,3,Hazy-G,Patrick Mahomes,QB
+19,3,RJ,Davante Adams,WR
+20,3,Caleb,Josh Allen,QB
+21,3,Esteban,Amon-Ra St. Brown,WR
+22,3,Matthew,Jaylen Waddle,WR
+23,3,--hidden--,DeVonta Smith,WR
+24,3,Jacob,Chris Olave,WR
+25,4,Jacob,Joe Mixon,RB
+26,4,--hidden--,Travis Etienne Jr.,RB
+27,4,Matthew,Najee Harris,RB
+28,4,Esteban,Mark Andrews,TE
+29,4,Caleb,Tee Higgins,WR
+30,4,RJ,Cooper Kupp,WR
+31,4,Hazy-G,Aaron Jones Sr.,RB
+32,4,jeremiah,Calvin Ridley,WR
+33,5,jeremiah,Jahmyr Gibbs,RB
+34,5,Hazy-G,DK Metcalf,WR
+35,5,RJ,Amari Cooper,WR
+36,5,Caleb,George Kittle,TE
+37,5,Esteban,Joe Burrow,QB
+38,5,Matthew,Lamar Jackson,QB
+39,5,--hidden--,Deebo Samuel,WR
+40,5,Jacob,Rhamondre Stevenson,RB
+41,6,Jacob,Brandon Aiyuk,WR
+42,6,--hidden--,T.J. Hockenson,TE
+43,6,Matthew,Breece Hall,RB
+44,6,Esteban,Dameon Pierce,RB
+45,6,Caleb,J.K. Dobbins,RB
+46,6,RJ,Darren Waller,TE
+47,6,Hazy-G,Kenneth Walker III,RB
+48,6,jeremiah,Miles Sanders,RB
+49,7,jeremiah,Kyle Pitts Sr.,TE
+50,7,Hazy-G,Dallas Goedert,TE
+51,7,RJ,Keenan Allen,WR
+52,7,Caleb,Tyler Lockett,WR
+53,7,Esteban,Drake London,WR
+54,7,Matthew,DJ Moore,WR
+55,7,--hidden--,Justin Fields,QB
+56,7,Jacob,Justin Herbert,QB
+57,8,Jacob,San Francisco,DEF
+58,8,--hidden--,Dallas,DEF
+59,8,Matthew,Diontae Johnson,WR
+60,8,Esteban,Christian Watson,WR
+61,8,Caleb,Philadelphia,DEF
+62,8,RJ,Trevor Lawrence,QB
+63,8,Hazy-G,Terry McLaurin,WR
+64,8,jeremiah,Jonathan Taylor,RB
+65,9,jeremiah,DeAndre Hopkins,WR
+66,9,Hazy-G,Buffalo,DEF
+67,9,RJ,James Conner,RB
+68,9,Caleb,Tyler Higbee,TE
+69,9,Esteban,Michael Pittman Jr.,WR
+70,9,Matthew,Alexander Mattison,RB
+71,9,--hidden--,Justin Tucker,K
+72,9,Jacob,James Cook III,RB
+73,10,Jacob,Daniel Carlson,K
+74,10,--hidden--,Cam Akers,RB
+75,10,Matthew,Evan Engram,TE
+76,10,Esteban,New York,DEF
+77,10,Caleb,Dalvin Cook,RB
+78,10,RJ,Evan McPherson,K
+79,10,Hazy-G,David Njoku,TE
+80,10,jeremiah,Javonte Williams,RB
+81,11,jeremiah,Dak Prescott,QB
+82,11,Hazy-G,Mike Williams,WR
+83,11,RJ,Alvin Kamara,RB
+84,11,Caleb,Chris Godwin Jr.,WR
+85,11,Esteban,Isiah Pacheco,RB
+86,11,Matthew,Jerry Jeudy,WR
+87,11,--hidden--,David Montgomery,RB
+88,11,Jacob,Khalil Herbert,RB
+89,12,Jacob,Jordan Addison,WR
+90,12,--hidden--,Jahan Dotson,WR
+91,12,Matthew,Harrison Butker,K
+92,12,Esteban,Tyler Bass,K
+93,12,Caleb,Younghoe Koo,K
+94,12,RJ,Baltimore,DEF
+95,12,Hazy-G,Jason Myers,K
+96,12,jeremiah,D'Andre Swift,RB
+97,13,jeremiah,Pat Freiermuth,TE
+98,13,Hazy-G,Deshaun Watson,QB
+99,13,RJ,Aaron Rodgers,QB
+100,13,Caleb,Brock Purdy,QB
+101,13,Esteban,Mike Evans,WR
+102,13,Matthew,Rachaad White,RB
+103,13,--hidden--,Daniel Jones,QB
+104,13,Jacob,Gabe Davis,WR
+105,14,Jacob,George Pickens,WR
+106,14,--hidden--,Dalton Kincaid,TE
+107,14,Matthew,New Orleans,DEF
+108,14,Esteban,A.J. Dillon,RB
+109,14,Caleb,Antonio Gibson,RB
+110,14,RJ,Pittsburgh,DEF
+111,14,Hazy-G,Raheem Mostert,RB
+112,14,jeremiah,Cameron Dicker,K
+113,15,jeremiah,Miami,DEF
+114,15,Hazy-G,Geno Smith,QB
+115,15,RJ,Michael Thomas,WR
+116,15,Caleb,Denver,DEF
+117,15,Esteban,Cole Kmet,TE
+118,15,Matthew,Zay Flowers,WR
+119,15,--hidden--,New England,DEF
+120,15,Jacob,Anthony Richardson Sr.,QB
